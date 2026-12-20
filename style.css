@@ -1,12 +1,13 @@
-:root { --ground: #ECEEF1; --panel: #FFFFFF; --ink: #17171A; --subtle: #55575E; --line: #DDE0E6; --marker: #FFD52E; color-scheme: light dark; }
-@media (prefers-color-scheme: dark) { :root { --ground: #17171A; --panel: #26262B; --ink: #F4F4F5; --subtle: #AEB0B8; --line: #3A3B42; } }
+:root { --ground: #ECEEF1; --panel: #FFFFFF; --ink: #17171A; --subtle: #55575E; --line: #DDE0E6; --mark-bg: #F4EEE8; --mark-top: #B7ABE2; --mark-low: #3F3380; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --ground: #17171A; --panel: #26262B; --ink: #F4F4F5; --subtle: #AEB0B8; --line: #3A3B42; --mark-bg: #14131C; --mark-top: #8E84C8; --mark-low: #C9BCF2; } }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
 main { max-width: 680px; margin: 0 auto; padding: 48px 24px 64px; }
 header { display: flex; align-items: center; gap: 12px; margin-bottom: 36px; }
 header a { color: var(--ink); text-decoration: none; font-weight: 800; letter-spacing: -0.02em; font-size: 20px; }
-.key { width: 32px; height: 32px; flex: none; }
+.mark { width: 32px; height: 32px; flex: none; }
+.m-bg { fill: var(--mark-bg); } .m-top { fill: var(--mark-top); } .m-low { fill: var(--mark-low); }
 h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.03em; margin: 0 0 8px; }
 h2 { font-size: 19px; line-height: 1.3; margin: 34px 0 8px; }
 p, li { color: var(--subtle); margin: 0 0 12px; }
